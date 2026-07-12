@@ -1,0 +1,45 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #111;
+}
+
+img {
+  width: 100%;
+  aspect-ratio: 9/10;
+  vertical-align: bottom;
+  object-fit: cover;
+}
+
+.v-loops {
+  display: grid;
+  width: 500px;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  height: 80vh;
+}
+
+.v-loop {
+  overflow: hidden;
+}
+.v-loop__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  will-change: transform;
+}
+.v-loop__inner img {
+  width: 100%;
+  display: block;
+}/*# sourceMappingURL=style.css.map */
